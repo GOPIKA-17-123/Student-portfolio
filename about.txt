@@ -1,0 +1,3 @@
+Hello, I am Gopika.
+I am a student learning Git and GitHub.
+I am interested in software development.
